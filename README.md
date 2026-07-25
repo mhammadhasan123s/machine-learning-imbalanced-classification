@@ -1,6 +1,6 @@
 # Machine Learning: Tackling Class Imbalance in Predictive Modelling
 
-An end-to-end study of how to handle a **severely imbalanced** binary classification problem — comparing baseline models against five imbalance-handling techniques (class weighting, random oversampling, SMOTE, threshold moving, and random undersampling) using Python / scikit-learn.
+An end-to-end study of how to handle a **severely imbalanced** binary classification problem comparing baseline models against five imbalance-handling techniques (class weighting, random oversampling, SMOTE, threshold moving, and random undersampling) using Python / scikit-learn.
 
 > Machine Learning course assignment (group project) · MSc Data Science & Analytics · Universiti Kebangsaan Malaysia (UKM)
 
